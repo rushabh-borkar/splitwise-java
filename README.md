@@ -2,29 +2,37 @@
 
 A backend-focused Splitwise clone built using pure Java and OOP concepts.
 
-## Completed Phase 1
-- Created User model
-- Implemented UserService
-- Added user creation and retrieval
-- Stored users using HashMap
-- Implemented showAllUsers()
+## Completed Features
+
+### Phase 1 - User Management
+- User model
+- UserService
+- User creation & retrieval
+- HashMap-based storage
+
+### Phase 2 - Expense Management
+- Expense model
+- ExpenseService
+- Equal split logic
+- Per-user expense calculation
 
 ## Concepts Used
-- Object-Oriented Programming (OOP)
+- OOP
 - Encapsulation
-- Constructors
+- Composition
 - Service Layer Architecture
-- Collections (HashMap)
+- HashMap
+- ArrayList
 - Object References
 
 ## Upcoming Features
-- Expense management
-- Equal split logic
-- Exact & percentage splits
-- Group expenses
 - Balance tracking
-- Debt simplification
+- Debt management
+- Group expenses
+- Exact & percentage splits
+- Spring Boot APIs
 
 ## Tech Stack
 - Java
 - Collections Framework
+- Git & GitHub
