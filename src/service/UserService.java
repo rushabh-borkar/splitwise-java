@@ -4,8 +4,6 @@ import model.User;
 import java.util.Map;
 import java.util.HashMap;
 
-import static javax.swing.UIManager.put;
-
 public class UserService
 {
     Map<String, User> users;
